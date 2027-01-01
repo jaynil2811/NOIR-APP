@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <!-- Strict local-only privacy: exclude cloud backup, allow optional device-to-device transfer -->
+    <cloud-backup>
+        <exclude domain="root" path="." />
+    </cloud-backup>
+    <device-transfer>
+        <include domain="database" path="noir_habits.db" />
+        <include domain="file" path="datastore/noir_preferences.preferences_pb" />
+    </device-transfer>
+</data-extraction-rules>

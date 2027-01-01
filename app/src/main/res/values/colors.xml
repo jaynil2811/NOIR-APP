@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="noir_bg">#050505</color>
+    <color name="noir_surface">#0A0A0A</color>
+    <color name="noir_card">#111111</color>
+    <color name="noir_accent">#B7F7C2</color>
+    <color name="noir_white">#FFFFFF</color>
+</resources>

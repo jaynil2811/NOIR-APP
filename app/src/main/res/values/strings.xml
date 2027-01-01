@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">NOIR</string>
+    <string name="notification_channel_name">Habit Reminders</string>
+    <string name="notification_channel_description">Minimal, calm reminders for your scheduled NOIR habits.</string>
+    <string name="action_mark_done">Mark Done</string>
+    <string name="action_snooze">Snooze 30m</string>
+</resources>

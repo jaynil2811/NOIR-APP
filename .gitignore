@@ -1,0 +1,28 @@
+# Build outputs
+build/
+app/build/
+.gradle/
+.kotlin/
+.cxx/
+.externalNativeBuild/
+captures/
+
+# Local machine & signing config
+local.properties
+*.jks
+*.keystore
+keystore.properties
+
+# Artifacts
+*.apk
+*.aab
+*.ap_
+
+# IDE files
+*.iml
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

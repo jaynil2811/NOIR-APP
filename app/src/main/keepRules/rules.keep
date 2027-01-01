@@ -1,0 +1,20 @@
+# Keep kotlinx.serialization serializers used for backup/restore
+-keepattributes *Annotation*, InnerClasses
+-dontnote kotlinx.serialization.AnnotationsKt
+-keepclassmembers class kotlinx.serialization.json.** {
+    *** Companion;
+}
+-keepclasseswithmembers class kotlinx.serialization.json.** {
+    kotlinx.serialization.KSerializer serializer(...);
+}
+-keep,includedescriptorclasses class com.noir.habittracker.domain.backup.**$$serializer { *; }
+-keepclassmembers class com.noir.habittracker.domain.backup.** {
+    *** Companion;
+}
+-keepclasseswithmembers class com.noir.habittracker.domain.backup.** {
+    kotlinx.serialization.KSerializer serializer(...);
+}
+
+# Keep Room generated database impl
+-keep class * extends androidx.room.RoomDatabase { *; }
+-keep @androidx.room.Entity class * { *; }
