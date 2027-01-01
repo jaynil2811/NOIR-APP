@@ -8,11 +8,13 @@
     <img src="https://img.shields.io/badge/Kotlin-2.5-111111?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
     <img src="https://img.shields.io/badge/Compose-Material%203-111111?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
     <img src="https://img.shields.io/badge/Network-Offline%20only-0F291A?style=flat-square&labelColor=111111&color=8DE5A5" alt="Offline only" />
+    <a href="https://github.com/jaynil2811/NOIR-APP/releases/latest"><img src="https://img.shields.io/github/v/release/jaynil2811/NOIR-APP?style=flat-square&label=Release&color=8DE5A5&labelColor=111111" alt="Latest release" /></a>
     <a href="https://github.com/jaynil2811/NOIR-APP/actions/workflows/android-ci.yml"><img src="https://github.com/jaynil2811/NOIR-APP/actions/workflows/android-ci.yml/badge.svg" alt="Android CI" /></a>
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-111111?style=flat-square" alt="MIT License" /></a>
   </p>
 
   <p>
+    <a href="#download">Download</a> ·
     <a href="#screenshots">Screenshots</a> ·
     <a href="#features">Features</a> ·
     <a href="#permissions">Permissions</a> ·
@@ -24,6 +26,10 @@
 ---
 
 NOIR is a single-device Android app (`com.noir.habittracker`) combining daily habit tracking, a built-in focus timer, notes, and a local GPS run/walk tracker. Everything stays on the phone in Room and DataStore.
+
+## Download
+
+Download the latest APK (`NOIR-v1.0.0.apk`, Android 8.0+) from the [Releases page](https://github.com/jaynil2811/NOIR-APP/releases/latest) or directly [here](https://github.com/jaynil2811/NOIR-APP/releases/download/v1.0.0/NOIR-v1.0.0.apk).
 
 ## Screenshots
 
